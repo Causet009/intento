@@ -1,0 +1,394 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MIXOLOGY | Guía Profesional de Cócteles Artesanales</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700;900&family=Montserrat:wght@300;400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="container">
+            <div class="logo">
+                <span class="logo-icon">🍸</span>
+                <span class="logo-text">MIXOLOGY</span>
+            </div>
+            <ul class="nav-links">
+                <li><a href="#home" class="nav-link">Home</a></li>
+                <li><a href="#about" class="nav-link">Acerca de</a></li>
+                <li><a href="#tipos" class="nav-link">Clasificación</a></li>
+                <li><a href="#tecnicas" class="nav-link">Técnicas</a></li>
+                <li><a href="#cocktails" class="nav-link">Cócteles</a></li>
+                <li><a href="#contact" class="nav-link">Contacto</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <header id="home" class="hero">
+        <div class="hero-overlay"></div>
+        <div class="hero-content">
+            <h1 class="hero-title">El Arte de la Mixología</h1>
+            <p class="hero-subtitle">Descubre la elegancia, tradición e innovación en cada copa</p>
+            <a href="#cocktails" class="cta-button">Explorar Cócteles</a>
+        </div>
+    </header>
+
+    <!-- About Section -->
+    <section id="about" class="section about-section">
+        <div class="container">
+            <div class="section-header">
+                <h2>¿Qué es la Mixología?</h2>
+                <div class="underline"></div>
+            </div>
+            <div class="about-grid">
+                <div class="about-card">
+                    <div class="card-icon">📚</div>
+                    <h3>Definición</h3>
+                    <p>La mixología es el arte y la ciencia de preparar bebidas alcohólicas de forma profesional. Combina técnicas precisas, conocimiento de sabores y presentación visual para crear experiencias únicas.</p>
+                </div>
+                <div class="about-card">
+                    <div class="card-icon">🎯</div>
+                    <h3>Filosofía</h3>
+                    <p>Un buen cóctel debe equilibrar sabores complementarios, texturas agradables y una presentación memorables. Es más que una bebida, es una experiencia sensorial completa.</p>
+                </div>
+                <div class="about-card">
+                    <div class="card-icon">🏆</div>
+                    <h3>Profesionalismo</h3>
+                    <p>Los bartenders profesionales combinan creatividad, precisión técnica y atención al detalle. Cada copa cuenta una historia y refleja dedicación y pasión.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- History Section -->
+    <section class="section history-section">
+        <div class="container">
+            <div class="history-content">
+                <div class="history-text">
+                    <h2>Historia de los Cócteles</h2>
+                    <p>El término "cóctel" apareció por primera vez en 1806 en el periódico "Balance and Columbian Repository" de Nueva York, definiéndose como una bebida alcohólica con un licor destilado, azúcar, agua y amargos.</p>
+                    <p>Durante la <strong>Ley Seca (1920-1933)</strong>, los cócteles ganaron popularidad masiva en bares clandestinos donde bartenders creativos inventaban nuevas bebidas para disimular el sabor del alcohol ilegal.</p>
+                    <p>El <strong>renacimiento de la mixología</strong> llegó en los años 2000, cuando bartenders redescubrieron recetas clásicas y las combinaron con técnicas modernas, llevando el arte de los cócteles a un nivel completamente nuevo.</p>
+                </div>
+                <div class="history-timeline">
+                    <div class="timeline-item">
+                        <div class="timeline-date">1806</div>
+                        <p>Primera mención de "Cóctel"</p>
+                    </div>
+                    <div class="timeline-item">
+                        <div class="timeline-date">1870</div>
+                        <p>Surgimiento de cócteles clásicos (Manhattan, Martini)</p>
+                    </div>
+                    <div class="timeline-item">
+                        <div class="timeline-date">1920-1933</div>
+                        <p>Ley Seca - Era dorada de la creatividad</p>
+                    </div>
+                    <div class="timeline-item">
+                        <div class="timeline-date">2000+</div>
+                        <p>Renacimiento y craft cocktails</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Tipos Section -->
+    <section id="tipos" class="section tipos-section">
+        <div class="container">
+            <div class="section-header">
+                <h2>Clasificación de Cócteles</h2>
+                <div class="underline"></div>
+            </div>
+            <div class="tipos-grid">
+                <div class="tipo-card">
+                    <div class="tipo-header">Sours</div>
+                    <p>Combinación clásica de licor destilado, jugo ácido (limón o lima) y jarabe. Balanceado entre lo ácido y lo dulce.</p>
+                    <span class="example">Ej: Margarita, Whiskey Sour</span>
+                </div>
+                <div class="tipo-card">
+                    <div class="tipo-header">Daisies</div>
+                    <p>Variante del Sour que incluye un licor de frutas. Más complejo y con notas frutales pronunciadas.</p>
+                    <span class="example">Ej: Daiquiri, Margarita</span>
+                </div>
+                <div class="tipo-card">
+                    <div class="tipo-header">Highballs</div>
+                    <p>Proporción 1:2 o 1:3 de licor base y mezclador. Refrescante y fácil de preparar.</p>
+                    <span class="example">Ej: Gin Tonic, Whiskey & Cola</span>
+                </div>
+                <div class="tipo-card">
+                    <div class="tipo-header">Martinis</div>
+                    <p>Gin o vodka mezclado con vermut seco. Revuelto o agitado, servido bien frío en copa de cóctel.</p>
+                    <span class="example">Ej: Martini Dry, Vesper</span>
+                </div>
+                <div class="tipo-card">
+                    <div class="tipo-header">Coladas</div>
+                    <p>Crema de coco, jugo de piña y licor. Cremosa y tropical, frecuentemente licuada.</p>
+                    <span class="example">Ej: Piña Colada, Painkiller</span>
+                </div>
+                <div class="tipo-card">
+                    <div class="tipo-header">Flips & Punches</div>
+                    <p>Contienen huevo, crema o múltiples ingredientes. Ricos, complejos y sofisticados.</p>
+                    <span class="example">Ej: Pisco Punch, Eggnog</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Técnicas Section -->
+    <section id="tecnicas" class="section tecnicas-section">
+        <div class="container">
+            <div class="section-header">
+                <h2>Técnicas Esenciales de Preparación</h2>
+                <div class="underline"></div>
+            </div>
+            <div class="tecnicas-grid">
+                <div class="tecnica-card">
+                    <h3>Shake</h3>
+                    <p>Agitar vigorosamente con hielo. Se usa para bebidas con zumos, cremas o huevo. Crea más frío y diluye el cóctel de forma controlada.</p>
+                </div>
+                <div class="tecnica-card">
+                    <h3>Stir</h3>
+                    <p>Revolver suavemente con hielo. Para cócteles "espíritu-forward" como Martinis y Manhattans. Mantiene la purez de sabores.</p>
+                </div>
+                <div class="tecnica-card">
+                    <h3>Muddling</h3>
+                    <p>Machacar ingredientes frescos (hierbas, frutas) para liberar sabores y aceites. Esencial en Mojitos y Old Fashioneds.</p>
+                </div>
+                <div class="tecnica-card">
+                    <h3>Layering</h3>
+                    <p>Apilar ingredientes de diferentes densidades en capas visuales. Técnica decorativa que crea bebidas visualmente impactantes.</p>
+                </div>
+                <div class="tecnica-card">
+                    <h3>Blending</h3>
+                    <p>Licuar con hielo. Para bebidas tropicales o cremosas que necesitan consistencia suave y uniforme.</p>
+                </div>
+                <div class="tecnica-card">
+                    <h3>Flaming</h3>
+                    <p>Quemar la corteza de cítrico sobre el cóctel para infusionarlo con aceites aromáticos. Técnica dramática y sabor intenso.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Featured Cocktails -->
+    <section id="cocktails" class="section cocktails-section">
+        <div class="container">
+            <div class="section-header">
+                <h2>Cócteles Icónicos del Mundo</h2>
+                <div class="underline"></div>
+            </div>
+            <div class="cocktails-grid">
+                <!-- Cocktail 1 -->
+                <div class="cocktail-card">
+                    <div class="cocktail-image" style="background: linear-gradient(135deg, #a8632e 0%, #d4a574 100%);"></div>
+                    <div class="cocktail-body">
+                        <h3>Margarita</h3>
+                        <div class="cocktail-meta">
+                            <span class="origin">🌍 México</span>
+                            <span class="strength">💪 Fuerte</span>
+                        </div>
+                        <div class="ingredients">
+                            <p><strong>Ingredientes:</strong></p>
+                            <ul>
+                                <li>45 ml Tequila Blanco</li>
+                                <li>20 ml Triple Sec</li>
+                                <li>25 ml Jugo de Limón fresco</li>
+                                <li>Borde de sal</li>
+                            </ul>
+                        </div>
+                        <p class="description">El cóctel mexicano por excelencia. Su balance entre lo ácido del limón, lo dulce del Triple Sec y la robustez del tequila lo convierte en un favorito universal.</p>
+                        <div class="technique-badge">Technique: SHAKE</div>
+                    </div>
+                </div>
+
+                <!-- Cocktail 2 -->
+                <div class="cocktail-card">
+                    <div class="cocktail-image" style="background: linear-gradient(135deg, #2d5016 0%, #5a9335 100%);"></div>
+                    <div class="cocktail-body">
+                        <h3>Mojito</h3>
+                        <div class="cocktail-meta">
+                            <span class="origin">🌍 Cuba</span>
+                            <span class="strength">💪 Moderado</span>
+                        </div>
+                        <div class="ingredients">
+                            <p><strong>Ingredientes:</strong></p>
+                            <ul>
+                                <li>45 ml Ron Blanco</li>
+                                <li>8-12 Hojas de Menta fresca</li>
+                                <li>25 ml Jugo de Lima</li>
+                                <li>30 ml Agua con gas</li>
+                                <li>15 ml Jarabe simple</li>
+                            </ul>
+                        </div>
+                        <p class="description">Refrescante y aromático. La menta machacada libera sus aceites esenciales, creando un cóctel que refresca en días calurosos con elegancia cubana.</p>
+                        <div class="technique-badge">Technique: MUDDLE & SHAKE</div>
+                    </div>
+                </div>
+
+                <!-- Cocktail 3 -->
+                <div class="cocktail-card">
+                    <div class="cocktail-image" style="background: linear-gradient(135deg, #7b3f00 0%, #a0522d 100%);"></div>
+                    <div class="cocktail-body">
+                        <h3>Manhattan</h3>
+                        <div class="cocktail-meta">
+                            <span class="origin">🌍 Nueva York</span>
+                            <span class="strength">💪 Muy Fuerte</span>
+                        </div>
+                        <div class="ingredients">
+                            <p><strong>Ingredientes:</strong></p>
+                            <ul>
+                                <li>50 ml Whisky Americano</li>
+                                <li>20 ml Vermut Rojo Italiano</li>
+                                <li>2 dashes Amargos Angostura</li>
+                                <li>Guinda de lujo</li>
+                            </ul>
+                        </div>
+                        <p class="description">Sofisticación en una copa. Este cóctel clásico combina la profundidad del whisky con la herbácea del vermut, creando un equilibrio adulto y timeless.</p>
+                        <div class="technique-badge">Technique: STIR</div>
+                    </div>
+                </div>
+
+                <!-- Cocktail 4 -->
+                <div class="cocktail-card">
+                    <div class="cocktail-image" style="background: linear-gradient(135deg, #8b5a3c 0%, #d4a574 100%);"></div>
+                    <div class="cocktail-body">
+                        <h3>Daiquiri</h3>
+                        <div class="cocktail-meta">
+                            <span class="origin">🌍 Cuba</span>
+                            <span class="strength">💪 Moderado</span>
+                        </div>
+                        <div class="ingredients">
+                            <p><strong>Ingredientes:</strong></p>
+                            <ul>
+                                <li>60 ml Ron Blanco Ligero</li>
+                                <li>30 ml Jugo de Lima fresco</li>
+                                <li>15 ml Jarabe simple</li>
+                                <li>Hielo crushed</li>
+                            </ul>
+                        </div>
+                        <p class="description">Elegancia pura. El equilibrio perfecto entre el ron, la acidez de la lima y la dulzura del jarabe lo convierte en el cóctel perfecto para descubrir los matices del buen ron.</p>
+                        <div class="technique-badge">Technique: SHAKE</div>
+                    </div>
+                </div>
+
+                <!-- Cocktail 5 -->
+                <div class="cocktail-card">
+                    <div class="cocktail-image" style="background: linear-gradient(135deg, #ff69b4 0%, #ff1493 100%);"></div>
+                    <div class="cocktail-body">
+                        <h3>Cosmopolitan</h3>
+                        <div class="cocktail-meta">
+                            <span class="origin">🌍 EE.UU.</span>
+                            <span class="strength">💪 Moderado</span>
+                        </div>
+                        <div class="ingredients">
+                            <p><strong>Ingredientes:</strong></p>
+                            <ul>
+                                <li>45 ml Vodka Premium</li>
+                                <li>20 ml Triple Sec</li>
+                                <li>25 ml Jugo de Arándano</li>
+                                <li>10 ml Jugo de Lima fresco</li>
+                            </ul>
+                        </div>
+                        <p class="description">Moderno y glamoroso. Famoso por la serie "Sex and the City". Frutal, refrescante y sofisticado, perfecto para noches de elegancia contemporánea.</p>
+                        <div class="technique-badge">Technique: SHAKE</div>
+                    </div>
+                </div>
+
+                <!-- Cocktail 6 -->
+                <div class="cocktail-card">
+                    <div class="cocktail-image" style="background: linear-gradient(135deg, #ff8c00 0%, #ffa500 100%);"></div>
+                    <div class="cocktail-body">
+                        <h3>Piña Colada</h3>
+                        <div class="cocktail-meta">
+                            <span class="origin">🌍 Puerto Rico</span>
+                            <span class="strength">💪 Moderado</span>
+                        </div>
+                        <div class="ingredients">
+                            <p><strong>Ingredientes:</strong></p>
+                            <ul>
+                                <li>45 ml Ron Blanco</li>
+                                <li>90 ml Jugo de Piña fresco</li>
+                                <li>45 ml Crema de Coco</li>
+                                <li>Hielo crushed</li>
+                            </ul>
+                        </div>
+                        <p class="description">Tropical y deliciosa. La combinación de ron, piña y crema de coco transporta directamente a playas paradisíacas. Cremosa, frutal y completamente adictiva.</p>
+                        <div class="technique-badge">Technique: BLEND</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Ingredients Section -->
+    <section class="section ingredients-section">
+        <div class="container">
+            <div class="section-header">
+                <h2>Ingredientes Esenciales para un Home Bar</h2>
+                <div class="underline"></div>
+            </div>
+            <div class="ingredients-list">
+                <div class="ingredients-column">
+                    <h3>Licores Base</h3>
+                    <ul>
+                        <li>Vodka</li>
+                        <li>Ginebra</li>
+                        <li>Ron (blanco y añejo)</li>
+                        <li>Tequila</li>
+                        <li>Whisky</li>
+                    </ul>
+                </div>
+                <div class="ingredients-column">
+                    <h3>Licores Modificadores</h3>
+                    <ul>
+                        <li>Vermut Seco</li>
+                        <li>Vermut Rojo</li>
+                        <li>Triple Sec</li>
+                        <li>Amargos Angostura</li>
+                        <li>Licores aromáticos</li>
+                    </ul>
+                </div>
+                <div class="ingredients-column">
+                    <h3>Ingredientes Frescos</h3>
+                    <ul>
+                        <li>Limones y Limas</li>
+                        <li>Menta fresca</li>
+                        <li>Hielo de calidad</li>
+                        <li>Jarabe simple casero</li>
+                        <li>Frutas variadas</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="section contact-section">
+        <div class="container">
+            <div class="section-header">
+                <h2>Conecta con Nosotros</h2>
+                <div class="underline"></div>
+            </div>
+            <div class="contact-content">
+                <p>¿Tienes preguntas sobre mixología? ¿Quieres compartir tus recetas favoritas o aprender más sobre el arte de los cócteles?</p>
+                <div class="contact-links">
+                    <a href="mailto:info@mixology.com" class="contact-button">📧 Email</a>
+                    <a href="#" class="contact-button">📱 Instagram</a>
+                    <a href="#" class="contact-button">👨‍💼 LinkedIn</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2026 MIXOLOGY. Todos los derechos reservados.</p>
+            <p style="margin-top: 0.5rem; font-size: 0.9rem; opacity: 0.7;">Bebe responsablemente. Si bebes, no conduzcas. Prohibida la venta a menores.</p>
+        </div>
+    </footer>
+</body>
+</html>
